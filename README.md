@@ -109,8 +109,7 @@ healthcare-icu-analytics/
 │   └── 06_validation_checks.sql  # Validation queries for key counts and dashboard figures
 ├── .gitignore                    # Excludes raw PhysioNet CSV files from version control
 ├── README.md                     # Project documentation (English)
-├── README.it.md                  # Project documentation (Italian)
-└── README.pt.md                  # Project documentation (Portuguese)
+
 ```
 
 ---
