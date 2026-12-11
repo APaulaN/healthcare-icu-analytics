@@ -1,0 +1,13 @@
+# Ignore raw clinical datasets (downloaded locally from PhysioNet)
+raw_data/
+*.csv.gz
+*.xlsx
+*.zip
+*.csv
+*.docx
+
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
